@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #ifndef SHAM_H
 #define SHAM_H
 
@@ -56,4 +55,3 @@ static inline sham_header_t sham_make(uint32_t seq, uint32_t ack, uint16_t flags
 }
 
 #endif 
-// ############## LLM Generated Code Ends ##############

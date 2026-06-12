@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 
 #include "sham.h"
 
@@ -499,4 +498,3 @@ int main(int argc, char **argv) {
     log_close();
     return 0;
 }
-// ############## LLM Generated Code Ends ##############
